@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <title>Contact</title>
+</head>
+
+<body>
+
+<header class="navbar">
+  <h2 class="logo">:) KLEIN<p>Lesotho Tourism</p></h2>
+
+  <button class="hamburger" onclick="toggleMenu()">=</button>
+
+  <nav class="link" id="navLinks">
+    <ul>
+      <button><li><a href="index.html">Home</a></li></button>
+      <button><li><a href="about.html">About</a></li></button>
+      <button><li><a href="services.html">Product/Services</a></li></button>
+      <button><li><a href="Gallery.html">Gallery</a></li></button>
+      <button><li><a href="Contact.html" class="active">Contact</a></li></button>
+      <button onclick="myFunction()">switch mode</button>
+    </ul>
+  </nav>
+</header>
+
+<section class="head">
+  <div>
+    <p><h3><b>Phone</b></h3>+266 57796113</p>
+  </div>
+  <div>
+    <p><h3><b>Email</b></h3><a href="mailto:lekhethomoketsepane4@gmail.com">lekhethomoketsepane4@gmail.com</a></p>
+  </div>
+  <div>
+    <p><h3><b>Location</b></h3>Mafeteng Alu Complex Thabana Morena Road</p>
+  </div>
+</section>
+
+<div class="container4">
+  <div class="box1">
+    <h2>Tour Booking & Inquiry Form</h2>
+    <p>Reserve a guided tour or lodge stay. All fields marked with * are required.</p>
+
+    <form id="app">
+      <label for="bookName" class="form-label">Full Name *</label>
+      <input type="text" id="bookName" class="form-control" placeholder="Lekhetho Moketsepane" required>
+
+      <label for="bookEmail" class="form-label">Email Address *</label>
+      <input type="email" id="bookEmail" class="form-control" placeholder="lekhetho@example.com" required>
+
+      <label for="bookPhone" class="form-label">Phone Number *</label>
+      <input type="tel" id="bookPhone" class="form-control" placeholder="+266 5800 0000" required>
+
+      <label for="bookService" class="form-label">Destination / Package *</label>
+      <select id="bookService" class="form-select" required>
+        <option value="">Choose destination...</option>
+        <option value="Semonkong Abseil & Trek">Semonkong Abseil & Trek</option>
+        <option value="Thaba Bosiu Heritage Tour">Thaba Bosiu Heritage Tour</option>
+        <option value="Sehlabathebe National Park">Sehlabathebe National Park</option>
+        <option value="Afriski Ski & Stay">Afriski Ski & Stay</option>
+      </select><br>
+
+      <label for="bookDate" class="form-label">Preferred Date *</label>
+      <input type="date" id="bookDate" class="form-control" required>
+
+      <label for="bookGuests" class="form-label">Number of Travelers *</label>
+      <input type="number" id="bookGuests" class="form-control" min="1" max="25" value="2" required>
+
+      <label for="bookNotes" class="form-label">Additional Information</label>
+      <textarea id="bookNotes" class="form-control" rows="3" placeholder="Dietary requests, 4x4 transfer needs, or questions..."></textarea>
+
+      <button type="submit" class="btn btn-lesotho w-100">Submit Booking Request</button>
+    </form>
+  </div>
+
+  <div class="box2">
+    <h2>Traveler Club Registration</h2>
+    <p>Register to save your profile in browser storage and unlock seasonal discounts.</p>
+
+    <form id="regForm">
+      <label for="fullname" class="form-label">Full Name *</label><br>
+      <input type="text" id="fullname" class="form-control" required><br>
+
+      <label for="regEmail" class="form-label">Email *</label><br>
+      <input type="email" id="regEmail" class="form-control" required><br>
+
+      <label for="regGender" class="form-label">Gender *</label><br>
+      <select id="regGender" class="form-select" required>
+        <option value="">Select...</option>
+        <option value="Female">Female</option>
+        <option value="Male">Male</option>
+        <option value="Prefer not to say">Prefer not to say</option>
+      </select><br>
+
+      <label for="password" class="form-label">Password (min 6 chars) *</label><br>
+      <input type="password" id="password" class="form-control" minlength="6" required><br>
+
+      <label for="password2" class="form-label">Confirm Password *</label><br>
+      <input type="password" id="password2" class="form-control" minlength="6" required><br>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <div class="sidebar-box">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 10px;">
+      <h4 style="font-weight: bold; margin: 0;">Saved Bookings (Local Storage)</h4>
+      <button type="button" id="clearStorageBtn" class="btn btn-danger btn-sm">Clear History</button>
+    </div>
+    <div id="savedBookingsList" class="small">No bookings saved yet.</div>
+  </div>
+</div>
+
+<header class="navbar bottom-navbar">
+  <h2 class="logo">:) KLEIN<p>Lesotho Tourism</p></h2>
+
+  <nav class="link">
+    <ul>
+      <button><li><a href="index.html">Home</a></li></button>
+      <button><li><a href="about.html">About</a></li></button>
+      <button><li><a href="services.html">Product/Services</a></li></button>
+      <button><li><a href="Gallery.html">Gallery</a></li></button>
+      <button><li><a href="Contact.html" class="active">Contact</a></li></button>
+      <button onclick="myFunction()">switch mode</button>
+    </ul>
+  </nav>
+</header>
+
+<script>
+const BOOKINGS_KEY = "kleinLesothoSavedBookings";
+const STORAGE_KEY = "kleinLesothoVisitorName";
+
+function renderSavedBookings() {
+  const listEl = document.getElementById("savedBookingsList");
+  if (!listEl) return;
+  const bookings = JSON.parse(localStorage.getItem(BOOKINGS_KEY) || "[]");
+  if (!bookings.length) {
+    listEl.textContent = "No bookings saved yet.";
+    return;
+  }
+  listEl.innerHTML = bookings
+    .map(function (b, idx) {
+      return (
+        "<div style='border-bottom:1px solid #ccc;padding:6px 0;text-align:left;'>" +
+        "<strong>" + (idx + 1) + ". " + b.service + "</strong><br>" +
+        "Name: " + b.name + " | Date: " + b.date + " | Guests: " + b.guests +
+        "</div>"
+      );
+    })
+    .join("");
+}
+
+document.getElementById("regForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  const nameField = document.getElementById("fullname") || document.getElementById("fullName");
+  const name = nameField ? nameField.value.trim() : "";
+  const pass1 = document.getElementById("password").value;
+  const pass2 = document.getElementById("password2").value;
+  const statusEl = document.getElementById("regStatusMessage");
+
+  if (pass1.length < 6) {
+    alert("Password must be at least 6 characters.");
+    if (statusEl) {
+      statusEl.style.color = "crimson";
+      statusEl.textContent = "Error: Password must be at least 6 characters.";
+    }
+    return;
+  }
+
+  if (pass1 !== pass2) {
+    alert("Passwords do not match");
+    if (statusEl) {
+      statusEl.style.color = "crimson";
+      statusEl.textContent = "Error: Passwords do not match.";
+    }
+    return;
+  }
+
+  if (name) {
+    localStorage.setItem(STORAGE_KEY, name);
+  }
+  alert(name);
+  alert("Registration Successful");
+  if (statusEl) {
+    statusEl.style.color = "darkgreen";
+    statusEl.textContent = "Success: Registration details validated.";
+  }
+});
+
+document.getElementById("app").addEventListener("submit", function(event) {
+  event.preventDefault();
+  const name = document.getElementById("bookName").value.trim();
+  const service = document.getElementById("bookService").value;
+  const date = document.getElementById("bookDate").value;
+  const guests = document.getElementById("bookGuests").value;
+
+  if (name) {
+    localStorage.setItem(STORAGE_KEY, name);
+  }
+
+  const bookings = JSON.parse(localStorage.getItem(BOOKINGS_KEY) || "[]");
+  bookings.push({ name: name, service: service, date: date, guests: guests });
+  localStorage.setItem(BOOKINGS_KEY, JSON.stringify(bookings));
+  renderSavedBookings();
+
+  alert(date);
+  alert("Application Successful");
+  let status = document.getElementById("appStatusMessage");
+  if (!status) {
+    status = document.createElement("p");
+    status.id = "appStatusMessage";
+    status.style.cssText = "margin-top:8px;font-weight:bold;font-size:14px;color:darkgreen;";
+    this.appendChild(status);
+  }
+  status.textContent = "Booking request recorded for " + service + " on " + date + ".";
+});
+
+document.getElementById("clearStorageBtn").addEventListener("click", function () {
+  localStorage.removeItem(BOOKINGS_KEY);
+  renderSavedBookings();
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  if (localStorage.getItem("kleinDarkMode") === "true") {
+    document.body.classList.add("dark-mode");
+  }
+
+  renderSavedBookings();
+
+  const params = new URLSearchParams(window.location.search);
+  const prefilledService = params.get("service");
+  if (prefilledService) {
+    const serviceSelect = document.getElementById("bookService");
+    if (serviceSelect) {
+      serviceSelect.value = prefilledService;
+    }
+  }
+
+  const nameFields = [
+    document.getElementById("fullname"),
+    document.getElementById("fullName"),
+    document.getElementById("bookName"),
+    document.getElementById("contactName")
+  ].filter(Boolean);
+
+  const savedName = localStorage.getItem(STORAGE_KEY);
+  if (savedName) {
+    nameFields.forEach((field) => {
+      if (!field.value) {
+        field.value = savedName;
+      }
+    });
+
+    const banner = document.createElement("div");
+    banner.id = "kleinSavedVisitorBanner";
+    banner.style.cssText =
+      "text-align:center;padding:8px 14px;margin:10px auto;max-width:600px;border-radius:8px;background:skyblue;color:grey;font-size:15px;";
+    banner.textContent = "Welcome back, " + savedName + " (loaded from localStorage).";
+    const target = document.querySelector(".container4") || document.body.firstElementChild;
+    if (target && target.parentNode) {
+      target.parentNode.insertBefore(banner, target);
+    }
+  }
+
+  nameFields.forEach((field) => {
+    field.addEventListener("change", function () {
+      const trimmed = field.value.trim();
+      if (trimmed) {
+        localStorage.setItem(STORAGE_KEY, trimmed);
+      }
+    });
+  });
+
+  const regForm = document.getElementById("regForm");
+  if (regForm && !document.getElementById("regStatusMessage")) {
+    const statusEl = document.createElement("p");
+    statusEl.id = "regStatusMessage";
+    statusEl.style.cssText = "margin-top:8px;font-weight:bold;font-size:14px;";
+    regForm.appendChild(statusEl);
+  }
+});
+
+function myFunction() {
+   var element = document.body;
+   element.classList.toggle("dark-mode");
+   localStorage.setItem("kleinDarkMode", element.classList.contains("dark-mode") ? "true" : "false");
+}
+
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("show");
+}
+</script>
+
+<footer>Lesotho Tourism-Powered by Klein</footer>
+</body>
+</html>
