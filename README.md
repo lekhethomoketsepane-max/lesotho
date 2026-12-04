@@ -1,7 +1,7 @@
 
 Lesotho Tourism
 
-Lesotho Tourism (branded under the Klein logo) is a responsive, multi-page tourism web application showcasing Lesotho's destinations, Basotho cultural heritage, and travel experiences. Developed for Web Design (BIWD2110) at Limkokwing University of Creative Technology.
+Lesotho Tourism (branded under the Klein logo) is a responsive, multi-page tourism web application showcasing Lesotho's destinations, Basotho cultural heritage, and travel experiences. Developed for Web Design at Limkokwing University of Creative Technology.
 
 Live Demo & Repository
 
